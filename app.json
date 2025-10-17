@@ -10,6 +10,10 @@
     "newArchEnabled": true,
     "ios": {
       "supportsTablet": true
+      "bundleIdentifier": "com.evelynmatias.geoapp",
+      "infoPlist": {
+        "NSLocaltionWhenInUseUsageDescription":"Este aplicativo precisa de acesso á sua localização para mostrar sua posição no mapa"
+      }
     },
     "android": {
       "adaptiveIcon": {
@@ -21,6 +25,7 @@
       "edgeToEdgeEnabled": true,
       "predictiveBackGestureEnabled": false
     },
+    
     "web": {
       "output": "static",
       "favicon": "./assets/images/favicon.png"
